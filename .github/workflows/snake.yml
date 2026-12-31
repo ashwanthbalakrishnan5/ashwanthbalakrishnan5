@@ -30,7 +30,7 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
-          committer: Ashwanth Balakrishnan <ashwanthbalakrishnan5@gmail.com>
-          author: Ashwanth Balakrishnan <ashwanthbalakrishnan5@gmail.com>
+          committer: Ashwanth Balakrishnan <me@ashwanthbk.com>
+          author: Ashwanth Balakrishnan <me@ashwanthbk.com>
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
